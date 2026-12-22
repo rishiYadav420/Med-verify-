@@ -1,0 +1,6 @@
+{
+  "name": "MedVerify — Medicine QR Authenticator",
+  "description": "AI-powered medicine QR code authenticity verifier with live camera scanning, optical verification beacon, and dosage guidance. Made by Rishi Yadav.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
